@@ -1,0 +1,29 @@
+table {
+    border: 1px dotted black;
+    border-collapse: collapse;
+    margin-bottom: 1em;
+}
+
+td, th {
+    border: 1px dotted black;
+    padding: 0.2em 0.5em 0.2em 0.5em;
+    text-align: left;
+    vertical-align: top;
+}
+
+input[type="text"],
+input[type="date"] {
+    padding: 0.3em;
+    min-width: 220px;
+}
+
+input[type="submit"] {
+    padding: 0.3em 0.8em;
+    margin: 0.2em;
+}
+
+.error {
+    color: red;
+    font-size: 0.85em;
+    margin-left: 0.5em;
+}
