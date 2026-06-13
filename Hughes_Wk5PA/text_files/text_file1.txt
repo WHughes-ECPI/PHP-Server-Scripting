@@ -1,0 +1,3 @@
+This is a test text file.
+
+It WAS created by clicking the Create File button and was edited using the Edit File Button.
